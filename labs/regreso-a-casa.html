@@ -3,20 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aegis46 case study: Confluence exploitation, malicious SSH access, Linux credential harvesting, shared-library reverse engineering and threat attribution.">
+  <meta name="description" content="ChrisH case study: Confluence exploitation, malicious SSH access, Linux credential harvesting, shared-library reverse engineering and threat attribution.">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests">
-  <title>Regreso a Casa | Aegis46</title>
+  <title>Regreso a Casa | ChrisH</title>
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/case.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
 <header class="topbar">
   <div class="shell nav">
-    <a class="brand" href="/"><span class="brand-mark">A46</span><span>Aegis46</span></a>
-    <nav><a href="/">Home</a><a class="active" href="/labs.html">Labs</a><a href="/tools.html">Tools</a><a href="/threat-intel.html">Threat Intel</a><a href="https://github.com/aegis46/aegis46.github.io">GitHub</a></nav>
+    <a class="brand" href="/"><span class="brand-mark">CH</span><span>ChrisH</span></a>
+    <nav><a href="/">Home</a><a class="active" href="/labs.html">Labs</a><a href="/tools.html">Tools</a><a href="/threat-intel.html">Threat Intel</a><a href="https://github.com/hey-chill/hey-chill.github.io">GitHub</a></nav>
   </div>
 </header>
 <main>
@@ -51,4 +52,4 @@ send_credential_thread()</code></pre><p>Recovered infrastructure included <code>
 <section class="shell section"><div class="eyebrow">FINAL FINDINGS</div><h2>Case conclusion</h2><div class="conclusion"><p>The evidence supports a continuous intrusion chain from exploitation of an internet-facing Confluence service through malicious SSH access and host-level credential theft. The threat actor altered the local SSH tooling, deployed a malicious shared library, captured authentication material and transmitted it to attacker-controlled infrastructure.</p><p>The recovered C2 data connected the host artefacts to publicly reported Chinese APT infrastructure used against Cambodian government organisations. The case required correlation across application logs, Linux authentication records, package integrity, ext4 metadata, ELF reverse engineering and external threat intelligence.</p><div class="tag-row"><span class="tag status">INVESTIGATION COMPLETE</span><span class="tag">ROOT CAUSE IDENTIFIED</span><span class="tag">CREDENTIAL THEFT CONFIRMED</span><span class="tag">ATTRIBUTION CORRELATED</span></div></div></section>
 <section class="shell section"><div class="eyebrow">REFERENCES</div><h2>Public reporting used for correlation</h2><div class="ioc-table"><div><span>ATLASSIAN</span><a href="https://confluence.atlassian.com/security/data-center-and-server-1295682276.html">CVE-2023-22515 security advisory</a></div><div><span>UNIT 42</span><a href="https://unit42.paloaltonetworks.com/chinese-apt-linked-to-cambodia-government-attacks/">Chinese APT Targeting Cambodian Government</a></div></div></section>
 <section class="shell section"><div class="eyebrow">LAB COMPLETION</div><h2>Blue Team Labs Online</h2><p class="section-intro">View the completed lab achievement on Blue Team Labs Online.</p><p class="section-intro"><a class="button primary" href="https://blueteamlabs.online/achievement/share/110063/257" target="_blank" rel="noreferrer">View Regreso a Casa completion</a></p></section>
-</main><footer class="shell footer"><span>Aegis46 · Regreso a Casa</span><a href="/labs.html">Back to Labs</a></footer></body></html>
+</main><footer class="shell footer"><span>ChrisH · Regreso a Casa</span><a href="/labs.html">Back to Labs</a></footer></body></html>

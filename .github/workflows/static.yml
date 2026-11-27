@@ -1,4 +1,4 @@
-name: Deploy Aegis46 site
+name: Deploy ChrisH site
 
 on:
   push:

@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Aegis46 case study: Latent investigation covering network reconnaissance, SMB payload delivery, IIS reverse-shell activity, memory forensics and AgentTesla malware analysis.">
+<meta name="description" content="ChrisH case study: Latent investigation covering network reconnaissance, SMB payload delivery, IIS reverse-shell activity, memory forensics and AgentTesla malware analysis.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests">
-<title>Latent | Aegis46</title>
+<title>Latent | ChrisH</title>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/case.css">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
-<header class="topbar"><div class="shell nav"><a class="brand" href="/"><span class="brand-mark">A46</span><span>Aegis46</span></a><nav><a href="/">Home</a><a class="active" href="/labs.html">Labs</a><a href="/tools.html">Tools</a><a href="/threat-intel.html">Threat Intel</a><a href="https://github.com/aegis46/aegis46.github.io">GitHub</a></nav></div></header>
+<header class="topbar"><div class="shell nav"><a class="brand" href="/"><span class="brand-mark">CH</span><span>ChrisH</span></a><nav><a href="/">Home</a><a class="active" href="/labs.html">Labs</a><a href="/tools.html">Tools</a><a href="/threat-intel.html">Threat Intel</a><a href="https://github.com/hey-chill/hey-chill.github.io">GitHub</a></nav></div></header>
 <main>
 <section class="hero case-hero shell"><div class="eyebrow">CASE FILE · BTLO · COMPLETE</div><h1>Latent<span> / network, memory &amp; malware forensics</span></h1><p class="hero-copy">Reconstruction of an intrusion beginning with service discovery and SMB share access, followed by ASPX payload execution, a reverse shell through IIS, persistence in the Windows Startup folder and static analysis of an AgentTesla sample.</p><div class="tag-row"><span class="tag status">CASE COMPLETE</span><span class="tag">WIRESHARK</span><span class="tag">VOLATILITY 3</span><span class="tag">PESTUDIO</span><span class="tag">VIRUSTOTAL</span><span class="tag">WINDOWS FORENSICS</span></div></section>
 
@@ -105,6 +106,6 @@ set PYTHONIOENCODING=utf-8</code></pre><p class="muted">The UTF-8 commands were 
 
 <section class="shell section"><div class="eyebrow">FINAL FINDINGS</div><h2>Case conclusion</h2><div class="conclusion"><p>The evidence supports a continuous intrusion chain from TCP service discovery through SMB access and ASPX payload delivery, followed by IIS-hosted reverse-shell execution and deployment of a persistent Windows executable.</p><p>Network and memory evidence complemented each other: Wireshark established the attack sequence and timing, while Volatility identified the executable, PID, process hierarchy and persistence path. PEStudio then provided the static characteristics needed to classify the packed malware sample as AgentTesla.</p><div class="tag-row"><span class="tag status">INVESTIGATION COMPLETE</span><span class="tag">17 QUESTIONS</span><span class="tag">NETWORK + MEMORY CORRELATED</span><span class="tag">MALWARE CLASSIFIED</span></div></div></section>
 </main>
-<footer class="shell footer"><span>Aegis46 · Latent</span><a href="/labs.html">Back to Labs</a></footer>
+<footer class="shell footer"><span>ChrisH · Latent</span><a href="/labs.html">Back to Labs</a></footer>
 </body>
 </html>
